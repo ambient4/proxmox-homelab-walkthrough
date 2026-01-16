@@ -9,8 +9,15 @@ Project Sentinel is an on-premises virtualization lab designed to simulate an en
 
 This documentation serves as an engineering log of the deployment, covering hardware constraints, workaround configurations, and the final software stack.
 
-## 1. Hardware Stack
-We utilized available legacy hardware, which required specific BIOS hardening and kernel tweaks to support modern virtualization.
+## 📚 Table of Contents
+
+1. [Hardware & BIOS Hardening](docs/01-hardware-and-bios.md)
+2. [Installation & Troubleshooting](docs/02-installation-and-troubleshooting.md)
+3. [Networking & Resource Allocation](docs/03-networking-and-resources.md)
+4. [Identity (Active Directory) Setup](docs/04-active-directory-setup.md)
+5. [Monitoring & Logging](docs/05-monitoring-and-logging.md)
+6. [Automation Engine (n8n)](docs/06-automation-n8n.md)
+7. [Security & Performance Optimization](docs/07-security-and-optimization.md)
 
 | Component | Specification | Notes |
 | :--- | :--- | :--- |
