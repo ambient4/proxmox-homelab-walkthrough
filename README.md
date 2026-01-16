@@ -9,7 +9,7 @@ Project Sentinel is an on-premises virtualization lab designed to simulate an en
 
 This documentation serves as an engineering log of the deployment, covering hardware constraints, workaround configurations, and the final software stack.
 
-## 📚 Table of Contents
+## Table of Contents
 
 1. [Hardware & BIOS Hardening](docs/01-hardware-and-bios.md)
 2. [Installation & Troubleshooting](docs/02-installation-and-troubleshooting.md)
